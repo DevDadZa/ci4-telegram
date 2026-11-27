@@ -1,0 +1,6 @@
+/vendor/
+/.env
+/.phpunit.cache/
+/composer.lock
+*.log
+# // Colossians 3:23 - Whatever you do, work at it with all your heart.

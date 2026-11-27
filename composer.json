@@ -1,0 +1,12 @@
+{
+  "name": "devdadza/ci4-telegram",
+  "description": "Telegram messaging, verified recipients, health alerts and log forwarding for CodeIgniter 4.",
+  "type": "library",
+  "license": "proprietary",
+  "authors": [{"name": "Alwyn C. Joubert (DevDad)"}],
+  "require": {"php": "^8.2", "codeigniter4/framework": "^4.7.4", "ext-curl": "*", "ext-json": "*", "ext-mbstring": "*"},
+  "require-dev": {"phpunit/phpunit": "^10.5"},
+  "autoload": {"psr-4": {"DevDad\\Telegram\\": "src/"}},
+  "autoload-dev": {"psr-4": {"DevDad\\Telegram\\Tests\\": "tests/"}},
+  "scripts": {"test": "phpunit", "demo": "php examples/operations.php"}
+}
