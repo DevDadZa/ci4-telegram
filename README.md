@@ -9,6 +9,8 @@
 
 By Alwyn C. Joubert · [DevDad](https://devdad.co.za) · [LinkedIn](https://www.linkedin.com/in/acjoubert/)
 
+[Project overview on DevDadZA](https://devdad.co.za/projects/ci4-telegram/)
+
 Connect your application to your own Telegram bot. Enable health alerts with a
 config switch, choose which CI4 log levels to forward, and control who can receive
 messages. Independent project; not affiliated with Telegram or CodeIgniter.
